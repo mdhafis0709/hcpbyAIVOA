@@ -34,7 +34,7 @@ loghcp/                     # repository root
 
 ### 1. Clone the repo (if you haven’t already)
 ```bash
-git clone <repo‑url>
+git clone https://github.com/mdhafis0709/hcpbyAIVOA.git
 cd loghcp
 ```
 
